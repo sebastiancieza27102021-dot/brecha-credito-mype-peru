@@ -1,0 +1,30 @@
+dimension,categoria,casos_con_ruc,casos_sin_ruc,prestamo_con_ruc,prestamo_sin_ruc,brecha_puntos
+Total,Todos,2073,12013,27.9,11.4,16.5
+Ventas,Quintil 1,68,2992,18.5,7.2,11.3
+Ventas,Quintil 2,176,2583,14.3,9.9,4.4
+Ventas,Quintil 3,279,2390,21.2,9.8,11.4
+Ventas,Quintil 4,500,2171,24.9,14.5,10.4
+Ventas,Quintil 5,1050,1877,34.5,18.1,16.4
+Antigüedad,1. 0 a 2 años,395,4445,27.6,10,17.6
+Antigüedad,2. 3 a 5 años,472,2790,29.2,12.6,16.6
+Antigüedad,3. 6 a 10 años,433,1844,31.4,13,18.4
+Antigüedad,4. Más de 10 años,773,2934,24.9,11.3,13.6
+Educación,Primaria o menos,205,3502,19.7,9,10.7
+Educación,Secundaria,724,5785,30.9,11.4,19.5
+Educación,Superior,1144,2722,27.2,13.9,13.3
+Región,Lima Metropolitana,352,1563,20.5,7.6,12.9
+Región,Resto de la costa,747,4534,30.6,14,16.6
+Región,Selva,432,2985,40.5,12.3,28.2
+Región,Sierra,542,2931,31.5,13.3,18.2
+Rubro,"Agro, pesca y minería",16,262,19.9,13.8,6.1
+Rubro,Alojamiento y restaurantes,230,1649,29.8,11.1,18.7
+Rubro,Comercio,880,4268,30.4,11.9,18.5
+Rubro,Construcción,80,485,17.2,12.5,4.7
+Rubro,Manufactura,218,1268,33.2,11.3,21.9
+Rubro,Otros servicios,580,1640,21.9,8.9,13
+Rubro,Transporte,69,2441,36.6,12.2,24.4
+Trabajadores,1. Solo el dueño,1107,8989,22.5,10.1,12.4
+Trabajadores,2. De 2 a 4,888,2958,34.7,16.4,18.3
+Trabajadores,3. 5 o más,78,66,39.3,16.4,22.9
+Área,Rural,163,2255,26.5,9.8,16.7
+Área,Urbano,1910,9758,28,11.6,16.4

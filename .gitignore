@@ -1,0 +1,4 @@
+# Microdatos del INEI: se descargan de la fuente oficial
+*.zip
+datos/
+.ipynb_checkpoints/

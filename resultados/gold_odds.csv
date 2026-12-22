@@ -1,0 +1,23 @@
+variable,odds_ratio,min_95,max_95,valor_p
+con_ruc,2.055,1.694,2.493,0.000
+log_ventas,1.161,0.767,1.757,0.481
+log_ventas2,1.010,0.982,1.040,0.482
+log_trabajadores,1.284,1.064,1.549,0.009
+edad_dueno,1.043,1.010,1.076,0.010
+edad2,0.953,0.922,0.985,0.005
+rubro_Alojamiento y restaurantes,0.607,0.359,1.026,0.062
+rubro_Comercio,0.754,0.459,1.236,0.263
+rubro_Construcción,0.874,0.482,1.585,0.658
+rubro_Manufactura,0.966,0.573,1.630,0.898
+rubro_Otros servicios,0.741,0.443,1.238,0.252
+rubro_Transporte,1.023,0.627,1.668,0.928
+antiguedad_2. 3 a 5 años,1.195,0.985,1.450,0.071
+antiguedad_3. 6 a 10 años,1.160,0.934,1.442,0.179
+antiguedad_4. Más de 10 años,0.983,0.796,1.214,0.871
+region_Resto de la costa,1.897,1.515,2.375,0.000
+region_Selva,1.882,1.458,2.428,0.000
+region_Sierra,1.872,1.464,2.393,0.000
+area_Urbano,1.336,1.075,1.659,0.009
+sexo_dueno_Mujer,1.516,1.270,1.810,0.000
+educacion_dueno_Secundaria,1.373,1.127,1.672,0.002
+educacion_dueno_Superior,1.657,1.339,2.051,0.000
